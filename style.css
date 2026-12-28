@@ -2,7 +2,7 @@
   color-scheme: light;
   font-family: "Segoe UI", "Microsoft YaHei", sans-serif;
   color: #172033;
-  background: #f4f6fb;
+  background: #0c2154;
   font-synthesis: none;
   text-rendering: optimizeLegibility;
 }
@@ -98,7 +98,7 @@ h2 {
 }
 
 .repository-card time {
-  color: #778196;
+  color: #4462a2;
   font-size: 0.875rem;
 }
 
