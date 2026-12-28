@@ -1,0 +1,113 @@
+:root {
+  color-scheme: light;
+  font-family: "Segoe UI", "Microsoft YaHei", sans-serif;
+  color: #172033;
+  background: #f4f6fb;
+  font-synthesis: none;
+  text-rendering: optimizeLegibility;
+}
+
+* {
+  box-sizing: border-box;
+}
+
+body {
+  min-width: 320px;
+  min-height: 100vh;
+  margin: 0;
+  padding: 48px 20px;
+}
+
+.page {
+  width: min(100%, 760px);
+  margin: 0 auto;
+  padding: 40px;
+  border: 1px solid #e1e6f0;
+  border-radius: 16px;
+  background: #fff;
+  box-shadow: 0 12px 36px rgb(23 32 51 / 6%);
+}
+
+.page-header {
+  margin-bottom: 36px;
+}
+
+.eyebrow {
+  margin: 0 0 10px;
+  color: #5368c5;
+  font-size: 0.75rem;
+  font-weight: 700;
+  letter-spacing: 0.12em;
+}
+
+h1,
+h2,
+p {
+  margin-top: 0;
+}
+
+h1 {
+  margin-bottom: 8px;
+  font-size: clamp(2rem, 6vw, 2.75rem);
+}
+
+.intro {
+  margin-bottom: 0;
+  color: #5e687b;
+}
+
+h2 {
+  margin-bottom: 16px;
+  font-size: 1.2rem;
+}
+
+.status {
+  color: #5e687b;
+}
+
+.repository-list {
+  display: grid;
+  gap: 12px;
+  margin: 0;
+  padding: 0;
+  list-style: none;
+}
+
+.repository-card {
+  padding: 18px 20px;
+  border: 1px solid #e5e9f1;
+  border-radius: 10px;
+  background: #fff;
+}
+
+.repository-card a {
+  color: #344ca8;
+  font-weight: 700;
+  text-decoration: none;
+}
+
+.repository-card a:hover,
+.repository-card a:focus-visible {
+  text-decoration: underline;
+}
+
+.repository-card p {
+  margin: 8px 0;
+  color: #5e687b;
+  line-height: 1.5;
+}
+
+.repository-card time {
+  color: #778196;
+  font-size: 0.875rem;
+}
+
+@media (max-width: 520px) {
+  body {
+    padding: 20px 12px;
+  }
+
+  .page {
+    padding: 26px 20px;
+  }
+}
